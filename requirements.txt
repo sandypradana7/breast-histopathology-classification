@@ -1,0 +1,17 @@
+# Core scientific computing
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+Pillow
+
+# Deep learning
+# Install a PyTorch/TorchVision pair compatible with your OS and CUDA setup.
+torch
+torchvision
+
+# Notebook environment
+jupyter
+ipykernel
